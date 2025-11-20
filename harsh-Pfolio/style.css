@@ -1,0 +1,65 @@
+/* src/index.css */
+
+/* Reset default margins and paddings */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Set full height for base layout */
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #4b4b4b;
+  color: #353232;
+}
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Anchor tag base style */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Utility class for centered content */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Responsive image */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Button default reset */
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+/* Headings spacing */
+h1,
+h2,
+h3,
+h4 {
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+/* Paragraph spacing */
+p {
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}

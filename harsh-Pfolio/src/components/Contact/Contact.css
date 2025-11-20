@@ -1,0 +1,114 @@
+.contact {
+  padding: 60px 20px;
+  text-align: center;
+  background: linear-gradient(to right, #a8a9aa, #9ef085);
+}
+
+.contact-title {
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 40px;
+}
+
+.contact-container {
+  border-radius: 2rem;
+  border-color: #222;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+  flex-wrap: wrap; /* Ensures stacking if space is tight */
+}
+
+.contact-info {
+  max-width: 500px;
+  text-align: left;
+}
+
+.social-links {
+  padding: 14px 60px;
+  border: 2px solid #ccc;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  flex-wrap: wrap; /* Forces wrap on too-small screens */
+  justify-content: center;
+}
+
+.icon-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.25rem;
+  color: #222;
+  text-decoration: none;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.icon-link:hover {
+  color: #0077b5;
+  transform: translateX(5px);
+}
+
+.icon-link svg {
+  font-size: 1.5rem;
+}
+
+/* Tablet screens */
+@media screen and (max-width: 900px) {
+  .contact-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+  }
+}
+
+/* Phones and very small screens */
+@media screen and (max-width: 600px) {
+  .contact {
+    padding: 32px 8px;
+  }
+  .contact-title {
+    font-size: 1.4rem;
+    margin-bottom: 22px;
+  }
+  .contact-info {
+    max-width: 98vw;
+    font-size: 1rem;
+  }
+  .social-links {
+    flex-direction: column;
+    padding: 10px 18px;
+    gap: 12px;
+    border-radius: 14px;
+    width: 98vw;
+    box-sizing: border-box;
+    align-items: stretch;
+  }
+  .icon-link {
+    font-size: 1rem;
+    gap: 8px;
+  }
+  .icon-link svg {
+    font-size: 1.25rem;
+  }
+  @media screen and (max-width: 600px) {
+  .contact-container {
+    width: 100%;
+    max-width: 98vw;
+    box-sizing: border-box;
+    padding: 0 4px;
+  }
+  .social-links {
+    width: 100%;
+    max-width: 95vw;
+    margin: 0 auto;
+    padding: 10px 8px;
+    box-sizing: border-box;
+  }
+}
+
+}
